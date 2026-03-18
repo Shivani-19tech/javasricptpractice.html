@@ -1,0 +1,141 @@
+<!-- question  practise in javascipt -->
+
+<html>
+
+<head>   <title> Even or odd </title>
+         <h2 style="color: blue; text-align :center;"> Lets practise some qustion in javascipt </h2>
+</head>
+
+
+    <body>
+                     
+             <script>
+                    
+//  Question no. 1 find even or odd number
+                     
+                         let   num =  prompt("Please enter a number :");
+                         
+
+                         if (num % 2 == 0 ){
+                               document.write(num + "is even ","<br> <br>");
+                          }
+                         else{
+                              document.write(num + "is odd ","<br> <br>");
+                         }
+
+
+// Question no.2 find the largest among three number
+               let a = 10, b =25, c = 15;
+               
+               
+               if (a >= b && a >=c){
+                    document.write(a + "is largest number","<br> <br>");
+                    }
+               
+              else if (b >= a && b >= c){
+                    document.write(b + "is largest number","<br> <br>");
+                    }
+              
+              else {
+                    document.write(c + "is largest number","<br> <br>");
+              }
+
+// Question no.3 lets check a number is positive negative or zero
+                let  x = -5 ;
+                
+                if (x > 0){
+                    document.write(x + "The number is positive :","<br> <br>")
+                }
+                else if (x < 0){
+                    document.write( x + "The number is negative :","<br> <br>")
+                }
+                else {x + "The number is zero ","<br> <br>"}
+
+                
+// Question no.4 print number 1 to 10
+               for (let i = 1; i <= 10; i++){
+                    document.write(i,"<br> <br>")
+               }
+
+//Question no.5  muttiplication table of  a given number 
+                let number = 19;
+
+                for (let j = 1; j <= 10; j++ )
+                {
+                    document.write (number + "*" + j + "=" +(number*j),"<br> <br>" );
+                }
+
+// Question no.6 sum of numbers from 1 to 10
+            
+              let  sum = 0;
+              for (let s = 1; s <= 10; s++){
+                    sum += s ;
+              }
+
+             document.write(("the sum is :"+ sum) ,"<br> <br>");
+
+
+
+//Question no.7  fuction add two number
+             function addNumbers(num1,num2){
+                    let result = num1 + num2;
+                    document.write(("the sum is :"+ result),"<br> <br>");
+             }
+
+// Question no.8 function to check if a number is prime
+function isPrime(n) {
+  if (n <= 1) return false;
+
+  // Check for divisors from 2 up to the square root of n
+  
+  for (let i = 2; i <= Math.sqrt(n); i++) {
+    if (n % i === 0) {
+      return false; // Found a divisor, so it's not prime
+    }
+  }
+
+  // If no divisors were found, it is prime
+  return true;
+}
+
+// Example usage:
+let testNumber = 29;
+
+if (isPrime(testNumber)) {
+  document.write((testNumber + " is a prime number."),"<br> <br>");
+} else {
+  document.write((testNumber + " is not a prime number."),"<br> <br>");
+               
+}
+
+
+
+
+// Question no.9 function to calculate the square of a number
+               function calculateSquare(r){
+                    return r*r;
+
+               }
+               let  aab = 4;
+               document.write("Square of "+ aab + "is:"+calculateSquare(aab),"<br> <br>");
+
+
+//Question no.10  find the factorial of a number  using a loop
+
+             let f = 15;
+             let factorial = 1;
+
+             for (let x = 1; x <= f; x++){
+                    factorial*= x;
+             }
+  
+             document.write(("factorial of " + f + "is: " + factorial),"<br> <br>");
+              
+             
+                    </script>
+
+
+
+    </body>
+
+</html>
